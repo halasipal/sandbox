@@ -1,0 +1,25 @@
+Modify (M): full access ownership nélkül, így ennek tiltásával megnyitni és módosítani sem lehet 
+Átnevezés: új fájl + eredeti törlése
+
+fájl: DENY
+	törlés ellen: fájlon DE, szülőmappán DC
+	megnyitás ellen: fájlon R/RX/GR/RD (M)
+	módosítás ellen: fájlon WD/AD (W/GW/M-nél nem lehet megnyitni)
+	attrib módosítás ellen: fájlon WA (attrib.exe sem módosítja, RA listázás nem működik)
+	birtoklás ellen: fájlon WO + block takeown.exe (UAC)
+	
+mappa: DENY
+	törlés ellen: mappán D (DE nem jó, DC nem kell szülőre)
+	módosítás ellen: mappán WD/AD (új fájl/mappa létrehozásának tiltása)
+	(DC kellhet, a meglévő fájlok és mappák módosíthatók/törölhetők)
+
+A szülő az nem a szülőmappát, hanem a megelőző ACL jogot jelenti!
+CI: továbbörököltetés almappákra
+OI: továbbörököltetés fájlokra
+IO: önmagán nem, csak az almappákra és fájlokra hat
+NP: csak önmagán, tovább nem öröklődik
+
+
+icacls Masol /deny %username%:(OI)(CI)(DC,DE,WD,AD,WA,WO)
+icacls Masol\Leadott /grant %username%:(DC,AD)
+icacls Masol\Leadott\Sajat_Nev /grant %username%:(OI)(CI)(M)

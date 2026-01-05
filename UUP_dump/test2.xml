@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!--
+
+https://displaycatalog.mp.microsoft.com/v7.0/products/lookup?alternateId=PackageFamilyName&Value=Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe&market=hu&languages=hu&fieldsTemplate=Details
+válaszban: products/0/displayskuavailabilities/0/sku/propeties/packages/0/fulfillmentdata/wubundleid - refreshcache, getextendedupdateinfo (rev.id+2)
+
+https://github.com/TitleOS/StoreLib
+https://github.com/MCMrARM/updateprocessor/blob/master/win10_store_network.cpp
+
+-->
+
+
+<e:Envelope xmlns:e="http://www.w3.org/2003/05/soap-envelope">
+    <e:Header xmlns="http://www.w3.org/2005/08/addressing">
+        <To>https://fe3.delivery.mp.microsoft.com/ClientWebService/client.asmx/secured</To>
+        <Action>http://www.microsoft.com/SoftwareDistribution/Server/ClientWebService/SyncUpdates</Action>
+        <Security xmlns="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd">
+            <WindowsUpdateTicketsToken xmlns="http://schemas.microsoft.com/msus/2014/10/WindowsUpdateAuthorization"
+                                       xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd"
+                                       wsu:id=" "> </WindowsUpdateTicketsToken>
+        </Security>
+    </e:Header>
+    <e:Body xmlns="http://www.microsoft.com/SoftwareDistribution/Server/ClientWebService">
+        <RefreshCache>
+            <cookie>
+                <Expiration>2127-08-08</Expiration>
+                <EncryptedData>
+                    wYG0gEftFWIY+mfYF7QPs0he15tRE59QQ6inZ+RakG+nJuf4OV54CadU5msDJqew3rX2ntzFtu9QzNIJxFaDp9b5HAuwlUS2dBKdLMDah2yQla7zxwyY7wc1ZINvdATu/luGFFt9Bmt+OhZ4zyUrxoaLHzhdsKnfOsj8aTianhe37ZC9x1dGq2dMAtSe0Wu+kwsmMaQjkq1JFwct+TLokw==
+                </EncryptedData>
+            </cookie>
+            <globalIDs>
+                <UpdateIdentity>
+                    <UpdateID>16C136B0-2CEC-4C2E-A06A-E5C9ECB2A96D</UpdateID>
+                    <RevisionNumber>1</RevisionNumber>
+                </UpdateIdentity>
+            </globalIDs>
+        </RefreshCache>
+        <SyncUpdates>
+            <cookie>
+                <Expiration>2127-08-08</Expiration>
+                <EncryptedData>
+                    wYG0gEftFWIY+mfYF7QPs0he15tRE59QQ6inZ+RakG+nJuf4OV54CadU5msDJqew3rX2ntzFtu9QzNIJxFaDp9b5HAuwlUS2dBKdLMDah2yQla7zxwyY7wc1ZINvdATu/luGFFt9Bmt+OhZ4zyUrxoaLHzhdsKnfOsj8aTianhe37ZC9x1dGq2dMAtSe0Wu+kwsmMaQjkq1JFwct+TLokw==
+                </EncryptedData>
+            </cookie>
+            <parameters>
+                <ExtendedUpdateInfoParameters>
+                    <XmlUpdateFragmentTypes>
+                        <XmlUpdateFragmentType>Extended</XmlUpdateFragmentType>
+                        <XmlUpdateFragmentType>LocalizedProperties</XmlUpdateFragmentType>
+                    </XmlUpdateFragmentTypes>
+                    <Locales>
+                        <string>hu-HU</string>
+                    </Locales>
+                </ExtendedUpdateInfoParameters>
+                <ProductsParameters>
+                    <!--Posts location="https://fe3.delivery.mp.microsoft.com/ClientWebService/client.asmx" Content-Type="application/soap+xml">
+                        <getBuildAndBranch OSVersion="10.0.0.0" FlightingBranchName="Beta"/>
+                        <Public OSVersion="10.0.{build}.0" FlightingBranchName="Retail"/>
+                        <Latest OSVersion="10.0.${build}.0" FlightingBranchName="ReleasePreview"/>
+                        <Insider OSVersion="10.0.{build}.1" CurrentBranch="{branch}"/>
+                    </Posts-->
+                    <!--Usage>Append post attributes to DeviceAttributes</Usage-->
+                    <!--DeviceAttributes>E:OSSkuId=48&amp;FlightRing=External&amp;IsFlightingEnabled=0&amp;OSVersion=10.0.19043.1&amp;FlightingBranchName=Retail</DeviceAttributes>
+                    <!-*-Products>PN=Client.OS.RS2.amd64&amp;V=0.0.0.0</Products-->
+                </ProductsParameters>
+                <FilterAppCategoryIds>
+                    <CategoryIdentifier>
+                        <Id>d8d75bb2-c5cd-44f2-8c26-c1d1ae5b13fa</Id>
+                    </CategoryIdentifier>
+                </FilterAppCategoryIds>
+                <SkipSoftwareSync>false</SkipSoftwareSync>
+                <NeedTwoGroupOutOfScopeUpdates>true</NeedTwoGroupOutOfScopeUpdates>
+                <TreatAppCategoryIdsAsInstalled>true</TreatAppCategoryIdsAsInstalled>
+                <AlsoPerformRegularSync>false</AlsoPerformRegularSync>
+            </parameters>
+        </SyncUpdates>
+        <GetExtendedUpdateInfo>
+            <cookie>
+                <Expiration>2127-08-08</Expiration>
+                <EncryptedData>
+                    wYG0gEftFWIY+mfYF7QPs0he15tRE59QQ6inZ+RakG+nJuf4OV54CadU5msDJqew3rX2ntzFtu9QzNIJxFaDp9b5HAuwlUS2dBKdLMDah2yQla7zxwyY7wc1ZINvdATu/luGFFt9Bmt+OhZ4zyUrxoaLHzhdsKnfOsj8aTianhe37ZC9x1dGq2dMAtSe0Wu+kwsmMaQjkq1JFwct+TLokw==
+                </EncryptedData>
+            </cookie>
+            <revisionIDs>
+                <int>253367069</int>
+                <int>253367070</int>
+                <int>253367071</int>
+                <!--int>205069481</int>
+                <int>205069482</int>
+                <!-*-int>252736835</int>
+
+                <int>1</int>
+                <int>2</int>
+                <int>3</int>
+                <int>158941041</int>
+                <int>158941042</int>
+                <int>158941043</int>
+                <int>158941044</int-->
+
+                <!--int>253398109</int>
+                <int>253398111</int>
+                <int>253398112</int>
+                <int>253398113</int>
+                <int>253398114</int>
+                <int>253398115</int>
+                <int>253398116</int>
+                <int>253398117</int>
+                <int>253398118</int>
+                <int>253398119</int>
+                <int>253398120</int>
+                <int>253398121</int>
+                <int>253398122</int>
+                <int>253398123</int>
+                <int>253398124</int-->
+            </revisionIDs>
+            <infoTypes>
+                <XmlUpdateFragmentType>FileUrl</XmlUpdateFragmentType>
+                <XmlUpdateFragmentType>Extended</XmlUpdateFragmentType>
+                <XmlUpdateFragmentType>LocalizedProperties</XmlUpdateFragmentType>
+            </infoTypes>
+            <locales>
+                <string>hu-HU</string>
+            </locales>
+        </GetExtendedUpdateInfo>
+        <GetFileLocations>
+            <cookie>
+                <Expiration>2127-08-08</Expiration>
+                <EncryptedData>
+                    wYG0gEftFWIY+mfYF7QPs0he15tRE59QQ6inZ+RakG+nJuf4OV54CadU5msDJqew3rX2ntzFtu9QzNIJxFaDp9b5HAuwlUS2dBKdLMDah2yQla7zxwyY7wc1ZINvdATu/luGFFt9Bmt+OhZ4zyUrxoaLHzhdsKnfOsj8aTianhe37ZC9x1dGq2dMAtSe0Wu+kwsmMaQjkq1JFwct+TLokw==
+                </EncryptedData>
+            </cookie>
+            <fileDigests>
+                <base64Binary>1L8fyAS+9ik9hnxfJQGRhgBEY5w=</base64Binary>
+                <base64Binary>ll385m2nEnqcCsjXJ3WX4HRl/OI=</base64Binary>
+                <base64Binary>tp3JySxm39nmKBL5KPLere2Ub0s=</base64Binary>
+            </fileDigests>
+        </GetFileLocations>
+        <GetExtendedUpdateInfo2>
+            <updateIDs>
+                <UpdateIdentity>
+                    <UpdateID>8C3E730E-E4B0-4248-985D-3BB16C7FF609</UpdateID>
+                    <RevisionNumber>1</RevisionNumber>
+                </UpdateIdentity>
+                <UpdateIdentity>
+                    <UpdateID>16C136B0-2CEC-4C2E-A06A-E5C9ECB2A96D</UpdateID>
+                    <RevisionNumber>1</RevisionNumber>
+                </UpdateIdentity>
+            </updateIDs>
+            <infoTypes>
+                <XmlUpdateFragmentType>FileUrl</XmlUpdateFragmentType>
+                <XmlUpdateFragmentType>Extended</XmlUpdateFragmentType>
+                <XmlUpdateFragmentType>LocalizedProperties</XmlUpdateFragmentType>
+            </infoTypes>
+            <locales>
+                <string>hu-HU</string>
+            </locales>
+        </GetExtendedUpdateInfo2>
+        <StartCategoryScan>
+            <requestedCategories>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>1</IndexOfAndGroup>
+                    <CategoryId>64293252-5926-453c-9494-2d4021f1c78d</CategoryId>
+                </CategoryRelationship>
+                <!--CategoryRelationship>
+                    <IndexOfAndGroup>1</IndexOfAndGroup>
+                    <CategoryId>253402B1-6356-4131-B1CD-F4F3B6D2B03C</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>2</IndexOfAndGroup>
+                    <CategoryId>BE437D05-6D78-42B6-9BC1-D38C6DE4A43D</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>3</IndexOfAndGroup>
+                    <CategoryId>1D503FEC-F86F-4E4F-88AF-A2CDF7D26A23</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>4</IndexOfAndGroup>
+                    <CategoryId>65B58C5C-5C7E-4B72-9D9F-9BDD15C506B3</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>5</IndexOfAndGroup>
+                    <CategoryId>CD5D53B1-33F7-4A95-B111-F51F187C7130</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>6</IndexOfAndGroup>
+                    <CategoryId>E632FE90-A5BA-43AA-BF81-9DE8413E83D8</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>7</IndexOfAndGroup>
+                    <CategoryId>4C767273-C3CD-470F-A00F-0A20E5C7762B</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>8</IndexOfAndGroup>
+                    <CategoryId>579FC437-D398-411C-A6C5-D01FD4523B94</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>9</IndexOfAndGroup>
+                    <CategoryId>214308D7-4262-449D-A78D-9A2306144B11</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>10</IndexOfAndGroup>
+                    <CategoryId>D7105978-11D5-4F62-AADF-AC0F1B610818</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>11</IndexOfAndGroup>
+                    <CategoryId>454A759B-FF5B-4A79-80D3-1CF15EBA0908</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>12</IndexOfAndGroup>
+                    <CategoryId>1A36FD17-5161-4651-AE2D-13384E427EA8</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>13</IndexOfAndGroup>
+                    <CategoryId>A5CE4925-61C9-42AA-B737-60063AF3D771</CategoryId>
+                </CategoryRelationship>
+                <CategoryRelationship>
+                    <IndexOfAndGroup>14</IndexOfAndGroup>
+                    <CategoryId>64293252-5926-453C-9494-2D4021F1C78D</CategoryId>
+                </CategoryRelationship-->
+            </requestedCategories>
+        </StartCategoryScan>
+    </e:Body>
+</e:Envelope>

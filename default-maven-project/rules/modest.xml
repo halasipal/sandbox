@@ -1,0 +1,12 @@
+<ruleset comparisonMethod="maven"
+	xmlns="http://mojo.codehaus.org/versions-maven-plugin/rule/2.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://mojo.codehaus.org/versions-maven-plugin/rule/2.0.0 http://mojohaus.org/versions-maven-plugin/xsd/rule-2.0.0.xsd">
+	<ignoreVersions>
+		<ignoreVersion type="regex">^.*[Aa]lpha.*$</ignoreVersion>
+		<ignoreVersion type="regex">^.*[Bb]eta.*$</ignoreVersion>
+		<ignoreVersion type="regex">^.*[Rr][Cc].*$</ignoreVersion>
+		<ignoreVersion type="regex">^.*[Ee][Aa].*$</ignoreVersion>
+		<!--ignoreVersion type="regex">^.*[Ss][Pp].*$</ignoreVersion-->
+	</ignoreVersions>
+</ruleset>

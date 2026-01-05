@@ -1,0 +1,17 @@
+rem Folder: "C:\Program Files (x86)\Windows Kits\10\bin\10.0.22621.0\x64"
+makecat.exe <path>\test.cdf		# BUG: makecat needs short path for cdf file (copy makecat next to cdf)
+makecert.exe -n "CN=Root Signing Self Authority" -r -sv <path>\root.pvk <path>\root.cer
+pvk2pfx.exe -pvk <path>\root.pvk -spc <path>\root.cer -pfx <path>\root.pfx
+signtool.exe sign /f <path>\root.pfx /fd certhash <path>\test.cat
+certmgr.exe -add <path>\root.cer -s ROOT
+
+
+test.cdf:
+[CatalogHeader]
+Name=test.cat
+ResultDir=.\
+
+[CatalogFiles]
+test=.\test.txt
+
+(above empty ending line is needed)
